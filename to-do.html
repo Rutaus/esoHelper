@@ -11,6 +11,7 @@
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
         integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
     <link rel="stylesheet" href="./CSS/style.css">
+    <script src="./scripts/to-do.js" defer></script>
 </head>
 
 <body class="todo-page">
@@ -59,7 +60,7 @@
                         </ul>
                     </li>
                     <li class="nav-item">
-                        <a class="nav-link" href="#">
+                        <a class="nav-link" href="to-do.html">
                             To-Do
                         </a>
                     </li>
@@ -92,17 +93,39 @@
          Categories 
         =========================== -->
 
-        <section class="container text-light mb-5">
+        <div class="container text-center my-5 to-do-list">
+            <h2>Here you can edit your own to-do list</h2>
+            <p class="my-4 fs-5">
+                Write down bellow anything you need to add to your To-Do list, and then press on the "Add item" button
+                to add it to the list
+            </p>
+            <h4 class="message">
+                What do you need to do next.. ?
+            </h4>
+            <div class="row justify-content-center mb-3">
+                <div class="col-4">
+                    <input type="text" id="listInput" class="form-control text-center" placeholder="Enter your item">
+                </div>
+            </div>
+            <button id="add-to-do" class="add-to-do btn btn-success">Add item</button>
+            <button id="complete-to-do" class="complete-to-do btn btn-primary">Complete Marked</button>
+            <button id="remove-to-do" class="remove-to-do btn btn-danger">Delete Marked</button>
+            <div id="newToDoList" class="added-to-do-list mt-5">
+
+            </div>
+        </div>
+
+        <!-- <section class="container text-light mb-5">
             <h2 class="text-center mb-4">
                 Important things to do with PLUS! :
             </h2>
             <div class="todo-list">
-                <div class="todo-item">
-                    <strong>Finish scribing quest</strong> - where i couldnt continue without dlc zone
-                </div>
-                <div class="todo-item">
+                <a href="./todo-details/scribing-quest.html" class="todo-item">
+                    <strong>Finish scribing quest</strong> - where i couldnt continue without DLC zone
+                </a>
+                <a href="./todo-details/mythics.html" class="todo-item">
                     <strong>Farm Mythic leads</strong>. List is bellow
-                </div>
+                </a>
                 <div class="todo-item">
                     <strong>Change colors on costumes</strong> => U -> Collectibles -> Appearance -> Costumes
                 </div>
@@ -120,9 +143,9 @@
                 Mythic - Dungeon - Where inside - (Lead name) :
             </h2>
             <div class="todo-list">
-                <div class="todo-item">
+                <a href="./todo-details/velothi-ur-mage.html" class="todo-item">
                     • Velothi Ur-Mage's Amulet - Scrivener's Hall - in the trophy room (Gold Shalk Clasp) •
-                </div>
+                </a>
                 <div class="todo-item">
                     • Huntsman's Warmask - March of Sacrifies - last boss (Mighty Bear's Snarl) •
                 </div>
@@ -170,7 +193,7 @@
                     Daily delve quest in Wrothgar with all characters
                 </div>
             </div>
-        </section>
+        </section> -->
 
     </main>
 
@@ -198,7 +221,8 @@
         </div>
     </footer>
 
-
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js"
+        integrity="sha256-OaVG6prZf4v69dPg6PhVattBXkcOWQB62pdZ3ORyrao=" crossorigin="anonymous"></script>
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
         integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
         crossorigin="anonymous"></script>
